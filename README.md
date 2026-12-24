@@ -3,6 +3,7 @@
 
 ## video
 - [vlc](https://www.videolan.org/vlc/) 播放本地视频，局域网存储(smb、ftp、plex)
+- [VelaTV](https://velatv.org) ([Google Play](https://play.google.com/store/apps/details?id=com.velatv.app)) 轻量级 Android TV / Google TV 原生视频播放器，支持个人本地存储、NAS (SMB)、WebDAV、Google Drive 和个人 Telegram 云盘视频，专为遥控器操作和小容量电视盒子自动清理缓存优化（无 IPTV）
 - [腾讯视频](http://v.qq.com/download.html#tv) 在线视频，加上下面的两个，就把bat三个大厂的的视频应用都装齐了
 - [优酷](http://pd.youku.com/CIBN)
 - [爱奇艺](http://app.iqiyi.com/tv/player/index.html)
